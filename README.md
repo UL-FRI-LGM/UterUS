@@ -12,11 +12,12 @@ This repository contains the UterUS dataset, a collection of 3D ultrasound volum
 ![Example of two volumes in Slicer3D.](sources/sample.png "Example of one of the volumes with the segmented uterine cavity, shown in Slicer3D.")
 
 ## Dataset
-The dataset consists of three main directories with volumes in [Neuroimaging Informatics Technology Initiative (NIfTI-2)](https://nifti.nimh.nih.gov/nifti-2) format (.nii.gz) located in the [dataset](dataset/) directory:
+The dataset consists of four main directories with volumes in [Neuroimaging Informatics Technology Initiative (NIfTI-2)](https://nifti.nimh.nih.gov/nifti-2) format (.nii.gz) and surface meshes (.obj) located in the [dataset](dataset/) directory:
 
-- [**annotated_volumes**](dataset/annotated_volumes/): 141 files representing _ultrasound volumes_ of the uterus that have corresponding segmentation annotations
-- [**annotations**](dataset/annotations/): 141 _segmentation volumes_ corresponding to the annotated volumes
-- [**volumes_without_annotations**](dataset/volumes_without_annotations/): 174 _ultrasound volumes_ without associated annotations
+- [**annotated_volumes**](dataset/annotated_volumes/): 137 files representing _ultrasound volumes_ of the uterus that have corresponding segmentation annotations
+- [**annotations**](dataset/annotations/): 137 _segmentation volumes_ corresponding to the annotated volumes
+- [**meshes**](dataset/meshes/): 137 3D surface meshes (.obj) corresponding to the annotated volumes
+- [**volumes_without_annotations**](dataset/volumes_without_annotations/): 124 _ultrasound volumes_ without associated annotations
   
 The volumes are named by the anonimized number of the medical center and the number of the sample (e.g. _04\_12.nii.gz_ comes from medical center number 4 and sample number 12). 
 The [info.csv](dataset/info.csv) file provides information about the volumes, including:
@@ -48,9 +49,14 @@ Examinations were conducted during the proliferative phase of the menstrual cycl
 ### Multi-Device Compatibility
 While most volumes were acquired using General Electric (GE) ultrasound machines, a portion of the data originates from Samsung devices, making the dataset multi-device. GE volumes were converted to the NIfTI format using the [Slicer3D](https://www.slicer.org/) extension [SlicerHeart](https://www.slicer.org/wiki/Documentation/4.5/Extensions/SlicerHeart). Samsung volumes were converted with a dedicated tool developed by their R&D team.
 
+### Dataset Updates
+The dataset has been cleaned to remove duplicate unannotated volumes (`14_01`–`14_50`, originating from the same examinations as `04_01`–`04_50`) along with four duplicate annotated entries (`13_39`, `22_20`, `22_55`, `22_57`), and `info.csv` was updated accordingly. As this cleanup mainly concerns the unannotated subset and metadata, the segmentation experiments and findings reported in our paper remain unaffected.
+
 ### Acknowledgments
 We thank the gynecologists from the following institutions for providing the data: Gynecology Clinic Gergolet, Miguel Hernández University of Elche, Alma Mater Studiorum - University of Bologna, Gynecology Clinic at the University of Bari, Complutense University of Madrid, University of Naples, Gynecology Clinic at the University of Udine, University of Genova, Gynecology Department at the General Hospital of Forli, Imperial College London, General Hospital in Prague, University of Trieste, University of Tübingen, Aristotle University of Thessaloniki, and Clinica Victoria in Malaga.
 We also thank Michele Losappio, Marco De Pasquale and Samsung's R&D team for all the help with converting their volumes for our usage. 
+
+We also thank Raphaël Assaraf (EPFL) for helping identify duplicate entries in the dataset. 
 
 ## Segmentation Model
 

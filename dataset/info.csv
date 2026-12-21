@@ -1,54 +1,54 @@
 Volume name;Contains annotation;US machine model;Group G/M/I/RIF
-04_01;Y;GE Voluson E8;G
-04_02;Y;GE Voluson E8;G
-04_03;Y;GE Voluson S8;G
-04_04;Y;GE Voluson S8;G
-04_05;Y;GE Voluson S8;G
-04_06;Y;GE Voluson S8;G
-04_07;Y;GE Voluson S8;G
-04_08;Y;GE Voluson S8;G
-04_09;Y;GE Voluson S8;G
-04_10;Y;GE Voluson S8;G
-04_11;Y;GE Voluson S8;G
-04_12;Y;GE Voluson S8;G
-04_13;Y;GE Voluson S8;G
-04_14;Y;GE Voluson E6;G
-04_15;Y;GE Voluson E6;G
-04_16;Y;GE Voluson E6;G
-04_17;Y;GE Voluson E6;G
-04_18;Y;GE Voluson E6;G
-04_19;Y;GE Voluson E6;I
-04_20;Y;GE Voluson E6;G
-04_21;Y;GE Voluson E6;G
-04_22;Y;GE Voluson E6;G
-04_23;Y;GE Voluson E8;G
-04_24;Y;GE Voluson E8;G
-04_25;Y;GE Voluson E8;G
-04_26;Y;GE Voluson E8;G
-04_27;N;GE Voluson E8;G
-04_28;Y;GE Voluson E8;G
-04_29;Y;GE Voluson E8;I
-04_30;Y;GE Voluson E8;G
-04_31;Y;GE Voluson E8;G
-04_32;Y;GE Voluson E8;I
-04_33;N;GE Voluson E8;G
-04_34;Y;GE Voluson E8;G
-04_35;Y;GE Voluson E8;G
-04_36;N;GE Voluson E8;G
-04_37;N;GE Voluson E8;G
-04_38;N;GE Voluson E8;G
-04_39;Y;GE Voluson E8;G
-04_40;Y;GE Voluson E8;G
-04_41;Y;GE Voluson E8;G
-04_42;Y;GE Voluson E8;I
-04_43;Y;GE Voluson E8;G
-04_44;Y;GE Voluson E8;G
-04_45;N;GE Voluson E8;G
-04_46;Y;GE Voluson E8;G
-04_47;Y;GE Voluson E8;G
-04_48;Y;GE Voluson E8;G
-04_49;Y;GE Voluson E8;G
-04_50;N;GE Voluson E8;G
+04_01;Y;GE Voluson Swift Bt20;G
+04_02;Y;GE Voluson Swift Bt20;I
+04_03;Y;GE Voluson Swift Bt20;I
+04_04;Y;GE Voluson Swift Bt20;G
+04_05;Y;GE Voluson Swift Bt20;I
+04_06;Y;GE Voluson Swift Bt20;I
+04_07;Y;GE Voluson Swift Bt20;I
+04_08;Y;GE Voluson Swift Bt20;I
+04_09;Y;GE Voluson Swift Bt20;G
+04_10;Y;GE Voluson Swift Bt20;G
+04_11;Y;GE Voluson Swift Bt20;I
+04_12;Y;GE Voluson Swift Bt20;I
+04_13;Y;GE Voluson Swift Bt20;G
+04_14;Y;GE Voluson Swift Bt20;G
+04_15;Y;GE Voluson Swift Bt20;I
+04_16;Y;GE Voluson Swift Bt20;I
+04_17;Y;GE Voluson Swift Bt20;I
+04_18;Y;GE Voluson Swift Bt20;G
+04_19;Y;GE Voluson Swift Bt20;I
+04_20;Y;GE Voluson Swift Bt20;I
+04_21;Y;GE Voluson Swift Bt20;G
+04_22;Y;GE Voluson Swift Bt20;I
+04_23;Y;GE Voluson Swift Bt20;I
+04_24;Y;GE Voluson Swift Bt20;I
+04_25;Y;GE Voluson Swift Bt20;I
+04_26;Y;GE Voluson Swift Bt20;G
+04_27;N;GE Voluson Swift Bt20;I
+04_28;Y;GE Voluson Swift Bt20;G
+04_29;Y;GE Voluson Swift Bt20;G
+04_30;Y;GE Voluson Swift Bt20;G
+04_31;Y;GE Voluson Swift Bt20;G
+04_32;Y;GE Voluson Swift Bt20;I
+04_33;N;GE Voluson Swift Bt20;I
+04_34;Y;GE Voluson Swift Bt20;G
+04_35;Y;GE Voluson Swift Bt20;G
+04_36;N;GE Voluson Swift Bt20;G
+04_37;N;GE Voluson Swift Bt20;G
+04_38;N;GE Voluson Swift Bt20;G
+04_39;Y;GE Voluson Swift Bt20;G
+04_40;Y;GE Voluson Swift Bt20;G
+04_41;Y;GE Voluson Swift Bt20;G
+04_42;Y;GE Voluson Swift Bt20;G
+04_43;Y;GE Voluson Swift Bt20;G
+04_44;Y;GE Voluson Swift Bt20;G
+04_45;N;GE Voluson Swift Bt20;I
+04_46;Y;GE Voluson Swift Bt20;I
+04_47;Y;GE Voluson Swift Bt20;I
+04_48;Y;GE Voluson Swift Bt20;I
+04_49;Y;GE Voluson Swift Bt20;I
+04_50;N;GE Voluson Swift Bt20;I
 07_01;N;Samsung HS70;G
 07_02;N;Samsung HS70;G
 07_03;N;Samsung HS70;G
@@ -90,7 +90,7 @@ Volume name;Contains annotation;US machine model;Group G/M/I/RIF
 13_02;Y;GE Voluson S10;RIF
 13_03;Y;GE Voluson S10;I
 13_04;Y;GE Voluson S10;I
-13_05;Y;GE Voluson S10;G
+13_05;Y;GE Voluson S10;
 13_06;Y;GE Voluson E8;G
 13_07;N;GE Voluson S10;I
 13_08;Y;GE Voluson S10;I
@@ -124,7 +124,6 @@ Volume name;Contains annotation;US machine model;Group G/M/I/RIF
 13_36;Y;GE Voluson S10;I
 13_37;Y;GE Voluson E8;I
 13_38;Y;GE Voluson S10;G
-13_39;Y;GE Voluson S10;I
 13_40;Y;GE Voluson S10;I
 13_41;Y;GE Voluson S10;G
 13_42;Y;GE Voluson S10;I
@@ -132,56 +131,6 @@ Volume name;Contains annotation;US machine model;Group G/M/I/RIF
 13_45;Y;GE Voluson S10;I
 13_46;Y;GE Voluson S10;G
 13_47;Y;GE Voluson S10;I
-14_01;N;GE Voluson Swift Bt23;G
-14_02;N;GE Voluson Swift Bt23;I
-14_03;N;GE Voluson Swift Bt23;I
-14_04;N;GE Voluson Swift Bt23;G
-14_05;N;GE Voluson Swift Bt23;I
-14_06;N;GE Voluson Swift Bt23;I
-14_07;N;GE Voluson Swift Bt23;I
-14_08;N;GE Voluson Swift Bt23;I
-14_09;N;GE Voluson Swift Bt23;G
-14_10;N;GE Voluson Swift Bt23;G
-14_11;N;GE Voluson Swift Bt23;I
-14_12;N;GE Voluson Swift Bt23;I
-14_13;N;GE Voluson Swift Bt23;G
-14_14;N;GE Voluson Swift Bt23;G
-14_15;N;GE Voluson Swift Bt23;I
-14_16;N;GE Voluson Swift Bt23;I
-14_17;N;GE Voluson Swift Bt23;I
-14_18;N;GE Voluson Swift Bt23;G
-14_19;N;GE Voluson Swift Bt23;I
-14_20;N;GE Voluson Swift Bt23;I
-14_21;N;GE Voluson Swift Bt23;G
-14_22;N;GE Voluson Swift Bt23;I
-14_23;N;GE Voluson Swift Bt23;I
-14_24;N;GE Voluson Swift Bt23;I
-14_25;N;GE Voluson Swift Bt23;I
-14_26;N;GE Voluson Swift Bt23;G
-14_27;N;GE Voluson Swift Bt23;I
-14_28;N;GE Voluson Swift Bt23;G
-14_29;N;GE Voluson Swift Bt23;G
-14_30;N;GE Voluson Swift Bt23;G
-14_31;N;GE Voluson Swift Bt23;G
-14_32;N;GE Voluson Swift Bt23;I
-14_33;N;GE Voluson Swift Bt23;I
-14_34;N;GE Voluson Swift Bt23;G
-14_35;N;GE Voluson Swift Bt23;G
-14_36;N;GE Voluson Swift Bt23;G
-14_37;N;GE Voluson Swift Bt23;G
-14_38;N;GE Voluson Swift Bt23;G
-14_39;N;GE Voluson Swift Bt23;G
-14_40;N;GE Voluson Swift Bt23;G
-14_41;N;GE Voluson Swift Bt23;G
-14_42;N;GE Voluson Swift Bt23;G
-14_43;N;GE Voluson Swift Bt23;G
-14_44;N;GE Voluson Swift Bt23;G
-14_45;N;GE Voluson Swift Bt23;I
-14_46;N;GE Voluson Swift Bt23;I
-14_47;N;GE Voluson Swift Bt23;I
-14_48;N;GE Voluson Swift Bt23;I
-14_49;N;GE Voluson Swift Bt23;I
-14_50;N;GE Voluson Swift Bt23;I
 17_01;N;Samsung HS40;
 17_02;N;Samsung HS40;
 17_03;N;Samsung HS40;
@@ -244,7 +193,6 @@ Volume name;Contains annotation;US machine model;Group G/M/I/RIF
 22_17;Y;GE Voluson E8;G
 22_18;Y;GE Voluson E8;G
 22_19;Y;GE Voluson E8;G
-22_20;Y;GE Voluson E8;I
 22_21;Y;GE Voluson E8;G
 22_22;Y;GE Voluson E8;G
 22_23;Y;GE Voluson E8;G
@@ -278,9 +226,7 @@ Volume name;Contains annotation;US machine model;Group G/M/I/RIF
 22_52;Y;GE Voluson E8;
 22_53;Y;GE Voluson E8;
 22_54;Y;GE Voluson E8;
-22_55;Y;GE Voluson E8;
 22_56;Y;GE Voluson E8;
-22_57;Y;GE Voluson E8;
 22_58;Y;GE Voluson E8;
 22_59;Y;GE Voluson E8;
 23_01;N;GE Voluson S10;
