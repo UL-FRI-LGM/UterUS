@@ -17,7 +17,7 @@ The dataset consists of four main directories with volumes in [Neuroimaging Info
 - [**annotated_volumes**](dataset/annotated_volumes/): 137 files representing _ultrasound volumes_ of the uterus that have corresponding segmentation annotations
 - [**annotations**](dataset/annotations/): 137 _segmentation volumes_ corresponding to the annotated volumes
 - [**meshes**](dataset/meshes/): 137 3D surface meshes (.obj) corresponding to the annotated volumes
-- [**volumes_without_annotations**](dataset/volumes_without_annotations/): 124 _ultrasound volumes_ without associated annotations
+- [**volumes_without_annotations**](dataset/volumes_without_annotations/): 145 _ultrasound volumes_ without associated annotations
   
 The volumes are named by the anonimized number of the medical center and the number of the sample (e.g. _04\_12.nii.gz_ comes from medical center number 4 and sample number 12). 
 The [info.csv](dataset/info.csv) file provides information about the volumes, including:
@@ -47,10 +47,12 @@ Exclusion criteria included:
 Examinations were conducted during the proliferative phase of the menstrual cycle for all participants. 
 
 ### Multi-Device Compatibility
-While most volumes were acquired using General Electric (GE) ultrasound machines, a portion of the data originates from Samsung devices, making the dataset multi-device. GE volumes were converted to the NIfTI format using the [Slicer3D](https://www.slicer.org/) extension [SlicerHeart](https://www.slicer.org/wiki/Documentation/4.5/Extensions/SlicerHeart). Samsung volumes were converted with a dedicated tool developed by their R&D team.
+While most volumes were acquired using General Electric (GE) ultrasound machines, a portion of the data originates from Samsung devices, making the dataset multi-device. GE volumes were converted to the NIfTI format using the [Slicer3D](https://www.slicer.org/) extension [SlicerHeart](https://www.slicer.org/wiki/Documentation/4.5/Extensions/SlicerHeart). Samsung volumes were converted with a dedicated tool developed by their R&D team. Newer GE Voluson (`.vol`) and corrected Samsung (`.mvl`) unannotated volumes were converted directly from native polar ultrasound files to `0.500 mm` isotropic NIfTI using verified Python scan-conversion scripts matching SlicerHeart geometry.
 
 ### Dataset Updates
 The dataset has been cleaned to remove duplicate unannotated volumes (`14_01`–`14_50`, originating from the same examinations as `04_01`–`04_50`) along with four duplicate annotated entries (`13_39`, `22_20`, `22_55`, `22_57`), and `info.csv` was updated accordingly. As this cleanup mainly concerns the unannotated subset and metadata, the segmentation experiments and findings reported in our paper remain unaffected.
+
+In the latest update, 21 unannotated GE Voluson volumes (`18_18`–`18_37`, `18_39`) were added to `volumes_without_annotations/` with matching metadata in `info.csv` (expanding the unannotated subset from 124 to 145, for 282 total volumes; manual annotations remain 137). Additionally, the 27 unannotated Samsung volumes (`17_01`–`17_13` and `21_01`–`21_15`) were replaced with corrected `0.500 mm` isotropic reconstructions from native `.mvl` files, resolving the legacy `1.20×–1.45×` voxel-spacing scaling error.
 
 ### Acknowledgments
 We thank the gynecologists from the following institutions for providing the data: Gynecology Clinic Gergolet, Miguel Hernández University of Elche, Alma Mater Studiorum - University of Bologna, Gynecology Clinic at the University of Bari, Complutense University of Madrid, University of Naples, Gynecology Clinic at the University of Udine, University of Genova, Gynecology Department at the General Hospital of Forli, Imperial College London, General Hospital in Prague, University of Trieste, University of Tübingen, Aristotle University of Thessaloniki, and Clinica Victoria in Malaga.
